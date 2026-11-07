@@ -46,19 +46,17 @@ While completing the demonstration, participants will be presented with one of t
 If you use this work in any way, please cite:
 ```bibtex
 @inproceedings{rotondo2026plasma,
-author = {Rotondo, Elias and Gorlatova, Maria},
-title = {Demo: Leveraging Large Multimodal Models in Real-Time as Safety Assistants in Augmented Reality},
-year = {2026},
-isbn = {9798400729515},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-url = {https://doi.org/10.1145/3842203.3844593},
-doi = {10.1145/3842203.3844593},
-booktitle = {Proceedings of the Second Workshop on Enhancing Security, Privacy, and Trust in Extended Reality},
-pages = {87–89},
-numpages = {3},
-location = {Austin, TX, USA},
-series = {XR Security '26}
+  author = {Rotondo, Elias and Gorlatova, Maria},
+  title = {Demo: Leveraging Large Multimodal Models in Real-Time as Safety Assistants in Augmented Reality},
+  year = {2026},
+  isbn = {9798400729515},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  doi = {10.1145/3842203.3844593},
+  booktitle = {Proceedings of the Second Workshop on Enhancing Security, Privacy, and Trust in Extended Reality},
+  pages = {87–89},
+  location = {Austin, TX, USA},
+  series = {XR Security '26}
 }
 ```
 
