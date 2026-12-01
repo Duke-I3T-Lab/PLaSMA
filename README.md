@@ -40,6 +40,9 @@ While completing the demonstration, participants will be presented with one of t
 
 ![Demonstration Scene](repo_assets/demo_scene.jpg)
 
+## Poster
+
+![Workshop Poster](PLaSMA_Poster_XRSecurity2026.jpg)
 
 ## Citation
 
